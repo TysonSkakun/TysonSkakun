@@ -51,7 +51,6 @@
 
 - **3D Book Viewer**: web application that allows users to interact with a digital book in a three-dimensional space. Built using Three.js and React Three Fiber, this project aims to provide a realistic and engaging reading experience. [Current Demo](https://link-to-the-past.vercel.app/)
 - **TaiL**: An educational/adventure AI Full-Stack Next.Js web application. [playtail.app](https://tail-waitlist.vercel.app/) [Images](https://docs.google.com/presentation/d/1cqv-WHZIfBiLzJznUPKSbBybhsoKb8m-iCnoT7pytFc/edit?usp=sharing)
-- **Personal Site**: My personal portfolio with AI to answer questions about me, and a place for people to view my current work. [TysonSkakun.dev](https://tysonskakun.dev)!
 - **Building In Public on X**: A collection of my ongoing Three.js and React Three Fiber projects. [X](https://x.com/TysonJeremy).
 
 ### 🌱 Currently Learning...
